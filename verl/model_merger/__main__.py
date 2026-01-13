@@ -46,6 +46,7 @@ For more details, please refer to documentation:
 https://verl.readthedocs.io/en/latest/advance/checkpoint.html#convert-fsdp-and-megatron-checkpoints-to-huggingface-format-model
 """
 
+import utils.session
 from .base_model_merger import generate_config_from_args, parse_args
 
 
